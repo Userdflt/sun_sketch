@@ -1,0 +1,5 @@
+{
+  "name": "SunSketch: Sun Study Calculator",
+  "description": "A web application that automatically generates approximate sun and shadow studies for architectural or landscape design. Calculate sun angles, shadow lengths, and directions based on date, time, location, and object height.",
+  "requestFramePermissions": []
+}
